@@ -1,0 +1,25 @@
+header{
+  background-color: floralwhite;
+  border-style: solid;
+  border-color: dimgrey;
+  border-width: 1px;
+  height:40px;
+  
+}
+body{
+  background-color: darkslategrey;
+}
+#header{
+  display: flex;
+  flex-direction: row;
+  gap:30px;
+  text-decoration: none;
+}
+a{
+  text-decoration: none;
+}
+footer{
+  position: fixed;
+  bottom: 0;
+  text-align: center;
+}

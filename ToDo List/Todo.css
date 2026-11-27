@@ -1,0 +1,22 @@
+body{
+  text-align: center;
+  background-color: peachpuff;
+  margin-top: 50px;
+}
+input{
+  width: 200px;
+  border-radius: 8px;
+  border-style: solid;
+  height: 20px;
+  margin-right: 10px;
+}
+button{
+  background: gray;
+  color: white;
+  border: none;
+  border-radius: 0;
+}
+ul{
+  list-style: none;
+  
+}
